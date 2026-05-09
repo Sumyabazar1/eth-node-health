@@ -1,0 +1,17 @@
+# Build output
+eth-node-health
+dist/
+
+# Go
+vendor/
+*.test
+*.out
+coverage.out
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
