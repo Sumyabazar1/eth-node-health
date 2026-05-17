@@ -1,5 +1,5 @@
 # Build output
-eth-node-health
+/eth-node-health
 dist/
 
 # Go
